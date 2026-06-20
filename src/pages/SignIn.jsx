@@ -222,7 +222,7 @@ const SignIn = () => {
 
         <div className="hidden lg:flex absolute top-10 left-10 z-30">
           <Link to="/" className="font-heading text-3xl font-bold text-white tracking-widest flex items-center gap-2 hover:text-primary transition-colors">
-            LM <span className="text-primary italic">Srimathi Silks </span>
+             <span className="text-primary italic">Srimathi Silks </span>
           </Link>
         </div>
 
